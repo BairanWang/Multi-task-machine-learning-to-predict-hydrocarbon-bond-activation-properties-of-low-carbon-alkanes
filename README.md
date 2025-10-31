@@ -1,4 +1,4 @@
-# ML+P
+# MLP
 ```python train.py --model mlp --lr 1e-4 --epoch 500```
 
 # Transformer
@@ -15,4 +15,5 @@
 | ------ | ----- | ------ |
 |  MLP   |   0.26  |  0.47 |
 | Transformer | 0.15 |  0.70 |
+
 | Interaction | 0.05 | 0.90 |
